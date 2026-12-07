@@ -1,0 +1,9 @@
+# Static site: nothing to build. This stops Netlify from trying to detect/run a build step.
+[build]
+  publish = "."
+  command = "echo no build needed"
+
+[[headers]]
+  for = "/config.json"
+  [headers.values]
+    Cache-Control = "no-store"
